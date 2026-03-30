@@ -55,10 +55,10 @@ public class Main {
         System.out.println("Task4");
 
         int[] inputArrays4 = {2300, 5600, 1700, -3500, 12_500};
-        boolean outputArrays4 = true;
+        boolean [] outputArrays4 = {true};
         for (int balance : inputArrays4) {
             if (balance < 0) {
-                outputArrays4 = false;
+                outputArrays4[0] = false;
                 break;
             }
         }
@@ -68,15 +68,15 @@ public class Main {
         System.out.println("Task5");
 
         int[] inputArrays5 = {350_000, 127_000, 225_250, 75_000, 555_000};
-        int outputArrays5 = 0;
+        int [] outputArrays5 = {0};
         for (int profit : inputArrays5) {
             if (profit > 0) {
-                outputArrays5++;
+                outputArrays5[0]++;
 
             }
         }
         System.out.println("inputArrays5: " + Arrays.toString(inputArrays5));
-        System.out.println("outputArray5: " + outputArrays5);
+        System.out.println("outputArray5: " + Arrays.toString(outputArrays5));
 
     }
 
